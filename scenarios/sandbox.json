@@ -1,0 +1,165 @@
+{
+  "name": "The Contested Valley",
+  "description": "Three powers with radically different personalities discover a resource-rich valley simultaneously. Watch how their natures drive diverging responses across generations.",
+  "generation_unit": "decade",
+  "personality_mode": "fixed",
+  "max_cascade_depth": 3,
+  "max_generations": 3,
+  "actors": [
+    {
+      "id": "iron_kingdom",
+      "name": "Iron Kingdom",
+      "type": "nation",
+      "personality": {
+        "traits": {
+          "strength": 0.82,
+          "aggression": 0.78,
+          "speed": 0.55,
+          "openness": 0.28,
+          "conscientiousness": 0.72,
+          "humour": 0.18,
+          "charisma": 0.52,
+          "extraversion": 0.42,
+          "agreeableness": 0.22,
+          "neuroticism": 0.38
+        },
+        "values": [
+          "military dominance",
+          "territorial expansion",
+          "honour in battle",
+          "self-sufficiency"
+        ],
+        "decision_style": "assertive and direct; views strength as the only lasting currency; treats negotiation as stalling",
+        "known_biases": [
+          "zero-sum thinking — another's gain is our loss",
+          "distrust of diplomacy as weakness",
+          "historical grievance against the Merchant Republic"
+        ]
+      },
+      "capabilities": {
+        "military": 0.85,
+        "economic": 0.48,
+        "diplomatic": 0.28,
+        "technological": 0.44,
+        "agricultural": 0.60
+      },
+      "relationships": {
+        "merchant_republic": "rival",
+        "nomad_confederation": "hostile"
+      },
+      "state": {
+        "territory_km2": 120000,
+        "population": 800000,
+        "treasury": 45,
+        "military_strength": 85,
+        "food_security": "stable"
+      }
+    },
+    {
+      "id": "merchant_republic",
+      "name": "Merchant Republic",
+      "type": "nation",
+      "personality": {
+        "traits": {
+          "strength": 0.38,
+          "aggression": 0.32,
+          "speed": 0.68,
+          "openness": 0.80,
+          "conscientiousness": 0.75,
+          "humour": 0.55,
+          "charisma": 0.82,
+          "extraversion": 0.78,
+          "agreeableness": 0.65,
+          "neuroticism": 0.28
+        },
+        "values": [
+          "trade prosperity",
+          "diplomatic networks",
+          "information advantage",
+          "economic leverage over military force"
+        ],
+        "decision_style": "calculates long-term return on every decision; prefers economic coercion and alliance-building over open conflict",
+        "known_biases": [
+          "overestimates economic leverage in military confrontations",
+          "underestimates pure aggression from the Iron Kingdom",
+          "tends to over-negotiate when speed is needed"
+        ]
+      },
+      "capabilities": {
+        "military": 0.42,
+        "economic": 0.90,
+        "diplomatic": 0.85,
+        "technological": 0.72,
+        "agricultural": 0.38
+      },
+      "relationships": {
+        "iron_kingdom": "rival",
+        "nomad_confederation": "trading_partner"
+      },
+      "state": {
+        "territory_km2": 45000,
+        "population": 350000,
+        "treasury": 180,
+        "military_strength": 35,
+        "trade_routes": 12
+      }
+    },
+    {
+      "id": "nomad_confederation",
+      "name": "Nomad Confederation",
+      "type": "faction",
+      "personality": {
+        "traits": {
+          "strength": 0.72,
+          "aggression": 0.58,
+          "speed": 0.88,
+          "openness": 0.65,
+          "conscientiousness": 0.42,
+          "humour": 0.62,
+          "charisma": 0.60,
+          "extraversion": 0.55,
+          "agreeableness": 0.50,
+          "neuroticism": 0.48
+        },
+        "values": [
+          "freedom of movement",
+          "adaptability over fixed territory",
+          "raiding as legitimate resource acquisition",
+          "honour among tribal chiefs"
+        ],
+        "decision_style": "opportunistic and adaptive; exploits chaos and indecision in others; switches alliances when it serves immediate interests",
+        "known_biases": [
+          "short-term thinking — struggles to commit to multi-decade strategies",
+          "internal factional disputes undermine unified action",
+          "undervalues permanent settlement advantages"
+        ]
+      },
+      "capabilities": {
+        "military": 0.68,
+        "economic": 0.35,
+        "diplomatic": 0.45,
+        "technological": 0.30,
+        "agricultural": 0.25,
+        "mobility": 0.95
+      },
+      "relationships": {
+        "iron_kingdom": "hostile",
+        "merchant_republic": "trading_partner"
+      },
+      "state": {
+        "territory_km2": 0,
+        "roaming_range_km2": 300000,
+        "population": 120000,
+        "tribal_chiefs": 7,
+        "treasury": 12,
+        "food_security": "seasonal"
+      }
+    }
+  ],
+  "trigger_events": [
+    {
+      "description": "Scouts from all three powers simultaneously discover the Goldenvale: a vast fertile valley with rich iron deposits, freshwater springs, and land enough to sustain 500,000 people. Maps reach each power's leadership within the same week. Whoever claims it first reshapes the regional balance of power permanently.",
+      "affected_actors": ["iron_kingdom", "merchant_republic", "nomad_confederation"]
+    }
+  ]
+}
